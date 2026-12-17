@@ -1,3 +1,5 @@
+> This is Scott Converse's fork of [ONLYOFFICE/onlyoffice.github.io](https://github.com/ONLYOFFICE/onlyoffice.github.io), kept for reference. For downloads, releases and support, use the original project.
+
 [![License](https://img.shields.io/badge/License-GNU_AGPL_v3-green.svg)](https://www.gnu.org/licenses/agpl-3.0)
 
 ## Overview
